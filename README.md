@@ -13,6 +13,7 @@ py -m streamlit run main.py
 ## Project Structure
 
 
+```text
 CST1510_CW2/
 ├── DATA/
 │   └── raw.csv
