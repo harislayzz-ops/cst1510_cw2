@@ -1,6 +1,6 @@
 ﻿# CST1510 Coursework 2
 
-Streamlit web application featuring user authentication, SQLite storage, data exploration, interactive charts, CRUD management, and an optional Ask AI page[cite: 5].
+Streamlit web application featuring user authentication, SQLite storage, data exploration, interactive charts, CRUD management, and an optional Ask AI page
 
 ## Run It
 
