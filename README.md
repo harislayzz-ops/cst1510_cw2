@@ -1,9 +1,10 @@
 ﻿# CST1510 Coursework 2
 
-Streamlit web app with user login, SQLite storage, data exploration, charts, CRUD management, and an optional Ask AI page.
+Streamlit web application featuring user authentication, SQLite storage, data exploration, interactive charts, CRUD management, and an optional Ask AI page[cite: 5].
 
 ## Run It
 
+```powershell
 py -m pip install -r requirements.txt
 py fetch_data.py
 py load_data.py
@@ -11,7 +12,6 @@ py -m streamlit run main.py
 
 
 ## Project Structure
-
 
 ```text
 CST1510_CW2/
